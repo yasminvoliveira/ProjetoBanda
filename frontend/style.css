@@ -1,0 +1,200 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #17191b;
+    background-color: #f2f3f2;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+}
+
+
+.cabecalho {
+    background-color: #0f172a;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    position: sticky;
+
+}
+
+
+.logo a {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+}
+
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.menu a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+
+.sobre-banda {
+    text-align: center;
+    margin-bottom: 50px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #d4d4d8;
+}
+
+.sobre-banda .subtitulo {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #71717a;
+    margin-bottom: 8px;
+}
+
+.sobre-banda h2 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #09090b;
+    letter-spacing: 3px;
+    margin-bottom: 24px;
+}
+
+.sobre-banda p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #3f3f46;
+    margin-bottom: 16px;
+}
+
+.sobre-banda p strong {
+    color: #09090b;
+    font-weight: 600;
+}
+
+.menu a:hover {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+
+.menu a.ativo {
+    color: #ffffff;
+    background-color: #2563eb;
+    /* Azul vibrante */
+    font-weight: 600;
+}
+
+.area-formulario {
+    display: flex;
+    justify-content: center;
+}
+
+.formulario {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    background-color: white;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    border: 1px solid black;
+}
+
+
+.formulario h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 0;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.campo {
+    margin-bottom: 18px;
+
+
+}
+
+.campo label {
+    display: block;
+    /*Faz o label ocupar a linha toda*/
+    margin-bottom: 5px;
+    font-weight: bold;
+    width: 100%;
+}
+
+.campo input,
+.campo select {
+    width: 100%;
+    padding: 7px;
+    border-radius: 6px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+}
+
+.campo input[type="radio"] {
+    /*isso se aplica a estilização só no input do tipo radio*/
+    width: auto;
+}
+
+.opcao {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.formulario button {
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    background-color: #1f2022;
+    color: white;
+}
+
+.formulario input:focus {
+    border: 1px solid rgb(0, 0, 0);
+    outline: none;
+    box-shadow: 0px 0px 5px rgb(141, 141, 141)
+}
+
+.formulario button:hover {
+    background-color: #2d2d2f;
+}

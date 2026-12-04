@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="cabecalho">
+        <div class="logo">
+            <a href="#">FHOP <span>MUSIC</span></a>
+        </div>
+        <nav class="menu">
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Agenda</a></li>
+                <li><a href="#" class="ativo">Solicitar Evento</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <main>
+            <section class="sobre-banda">
+                <span class="subtitulo">SOBRE NÓS</span>
+                <h2>FHOP MUSIC</h2>
+                <p>
+                    Nascida na <strong>Florianópolis House of Prayer</strong>, a FHOP Music é uma expressão musical
+                    fundamentada na oração contínua, na adoração sincera e no estudo profundo das Escrituras. Mais do
+                    que produzir canções, nosso propósito é servir à Igreja local, cultivando ambientes de intimidade e
+                    encontro real com Deus.
+                </p>
+                <p>
+                    Com uma sonoridade autêntica e letras centradas no Evangelho, viajamos por todo o Brasil e pelo
+                    mundo compartilhando o que temos vivido em nossa casa de oração. Se você deseja levar a FHOP Music
+                    para a sua igreja, conferência ou evento, preencha o formulário abaixo com os detalhes da
+                    programação.
+                </p>
+            </section>
+
+            <h2>CONTRATE-NOS</h2>
+            <form action="http://localhost:3000/evento" method="post" class="formulario">
+
+                <h3>Informações Responsável pelo Evento</h3>
+                <div class="campo">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite o nome do responsável pelo evento"
+                        required>
+                </div>
+
+
+                <div class="campo">
+                    <label for="email">Email</label>
+                    <input type="text" id="email" name="email" placeholder="ex. joao@gmail.com" required>
+                </div>
+
+
+                <div class="campo">
+                    <label for="telefone">Telefone</label>
+                    <input type="text" id="telefone" name="telefone" placeholder="ex. (19)9999-0000" required>
+                </div>
+
+                <h3>Informações do Evento</h3>
+                <div class="campo">
+                    <label for="nomeEvento">Nome do Evento</label>
+                    <input type="text" id="nomeEvento" name="nomeEvento" placeholder="Digite o nome do evento"
+                        required>
+                </div>
+
+                <div class="campo">
+                    <label for="data">Data do Evento</label>
+                    <input type="date" id="data" name="data_evento" required>
+                </div>
+
+                <div class="campo">
+                    <label for="data">Horário do Evento</label>
+                    <input type="time" id="horario" name="horario_evento" required>
+                </div>
+
+                <div class="campo">
+                    <label for="endereco">Endereço</label>
+                    <input type="text" id="endereco" name="endereco_evento" placeholder="ex. R.Severino Meireles n°10"
+                        required>
+                </div>
+
+                <div class="campo">
+                    <label for="data">Duração do Evento (em minutos)</label>
+                    <input type="text" id="duracao" name="duracao_evento" required>
+                </div>
+
+                <div class="campo">
+                    <label for="estimativa">Estimativa de Público</label>
+                    <input type="text" id="estimativa" name="estimativa_publico" placeholder="ex. 2.500 pessoas"
+                        required>
+                </div>
+
+                <div class="campo">
+                    <label for="">Ambiente do Evento</label>
+                    <div class="opcao">
+                        <input type="radio" id="fechado" name="ambiente" value="fechado" />
+                        <label for="revisao">Ambiente Fechado</label>
+                    </div>
+                    <div class="opcao">
+                        <input type="radio" id="arLivre" name="ambiente" value="arLivre" />
+                        <label for="arLivre">Ao Ar Livre</label>
+                    </div>
+                </div>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </main>
+</body>
+
+</html>
